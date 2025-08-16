@@ -1,0 +1,5 @@
+__pycache__
+.mypy_cache
+cpu_tb
+cpu.vcd
+*.code-workspace
